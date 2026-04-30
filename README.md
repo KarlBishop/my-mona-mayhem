@@ -1,67 +1,121 @@
-🌐 [Português (Brasil)](README.pt_BR.md) | [Español](README.es.md)
+<div align="center">
 
 # 🎮 Mona Mayhem
 
-**VS Code & GitHub Copilot CLI Workshop** — Build a GitHub Contribution Battle Arena
+### Build a GitHub Contribution Battle Arena with AI
 
-A workshop template for building a retro arcade-themed website with Astro that compares GitHub contribution graphs of two users. This is the **starting point** — you'll build the app step by step using GitHub Copilot.
+**A hands-on workshop where you build a retro arcade app — powered entirely by GitHub Copilot**
+
+[![Use this template](https://img.shields.io/badge/Use%20this%20template-2ea44f?style=for-the-badge&logo=github)](https://github.com/KarlBishop/my-mona-mayhem/generate)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+
+🌐 [Português (Brasil)](README.pt_BR.md) | [Español](README.es.md)
+
+</div>
+
+---
 
 ![Mona Mayhem Screenshot](https://github.com/user-attachments/assets/5eca79e2-cb9f-4e93-aa0d-23666ebde3b7)
-*What you'll build by the end of the workshop*
+*The retro arcade app you'll build — a head-to-head GitHub contribution battle between two users*
 
-## 📚 Workshop
+---
 
-The workshop supports two tracks — follow the one that matches your preferred workflow:
+## 🤔 What Is This?
 
-- **VS Code track** — Chat, Plan Mode, Agent Mode, background agents, and editor-native review loops
-- **CLI track** — `copilot`, `@file` context, `/plan`, autonomous edits, `/fleet`, `/delegate`, and `/review`
+Mona Mayhem is a **workshop template** that guides you from an empty repo to a fully themed retro arcade web app. You'll use GitHub Copilot as your coding partner at every step — planning, building, designing, and polishing — while learning real agentic workflows you can apply to your own projects.
 
-| Part | Title | Copilot Focus |
-|------|-------|---------------|
-| [00](workshop/00-overview.md) | Overview | Track selection and learning goals |
-| [01](workshop/01-setup.md) | Setup & Context Engineering | Instructions, permissions, and environment setup |
-| [02](workshop/02-plan-and-scaffold.md) | Plan & Scaffold | Planning the API and page architecture |
-| [03](workshop/03-agent-mode.md) | Build the Game | Agentic implementation and iteration |
-| [04](workshop/04-design-vibes.md) | Design-First Theming | Visual design planning and implementation |
-| [05](workshop/05-polish.md) | Polish & Parallel Work | Parallelism, reviews, and quality passes |
-| [06](workshop/06-bonus.md) | Bonus & Extensions | Open-ended feature ideas and extra Copilot experiments |
+> **Duration:** ~1 hour &nbsp;|&nbsp; **Level:** Intermediate &nbsp;|&nbsp; **Stack:** Astro / Node.js / TypeScript
+
+---
+
+## 🎯 Two Tracks — Choose Your Adventure
+
+The workshop runs as two parallel tracks. Follow the one that fits your workflow:
+
+| | 🖥️ VS Code Track | 💻 CLI Track |
+|---|---|---|
+| **Environment** | VS Code editor | Terminal |
+| **Key Features** | Chat, Plan Mode, Agent Mode, background & cloud agents | `copilot`, `/plan`, `/fleet`, `/delegate`, `/review` |
+| **Best For** | Developers who live in the IDE | Developers who prefer the command line |
+
+---
+
+## 🧠 What You'll Learn
+
+| # | Skill | Description |
+|---|-------|-------------|
+| 1 | **Context Engineering** | Teach Copilot about your codebase with instructions, references, and clear constraints |
+| 2 | **Plan First** | Draft architecture before implementation |
+| 3 | **Agentic Implementation** | Let Copilot carry out multi-step coding work with your supervision |
+| 4 | **Iterative Design** | Use Copilot to transform visuals and refine interaction details |
+| 5 | **Parallel Workflows** | Split work across agents, sessions, or delegated tasks |
+
+---
+
+## 📚 Workshop Parts
+
+| Part | Title | What You'll Do |
+|------|-------|----------------|
+| [00](workshop/00-overview.md) | Overview | Pick your track and review learning goals |
+| [01](workshop/01-setup.md) | Setup & Context Engineering | Configure your environment and give Copilot the right context |
+| [02](workshop/02-plan-and-scaffold.md) | Plan & Scaffold | Design the API and page architecture before writing code |
+| [03](workshop/03-agent-mode.md) | Build the Game | Implement the battle page and contribution graphs with agentic help |
+| [04](workshop/04-design-vibes.md) | Design-First Theming | Turn the scaffold into a polished retro arcade experience |
+| [05](workshop/05-polish.md) | Polish & Parallel Work | Run multi-agent workflows to improve UX, resilience, and quality |
+| [06](workshop/06-bonus.md) | Bonus & Extensions | Explore open-ended features and extra Copilot experiments |
+
+---
 
 ## 🚀 Quick Start
 
-1. **Create your own repo first** by either:
-   - clicking **Use this template** to create a new repo, or
-   - forking this repository.
-2. Choose your workshop path:
-   - **VS Code:** clone your repo and open it in VS Code.
-   - **GitHub Copilot CLI:** clone your repo locally, install `copilot`, and work from your terminal.
-3. Follow the [workshop guide](workshop/00-overview.md)
+1. **Create your own copy** — click **[Use this template](https://github.com/KarlBishop/my-mona-mayhem/generate)** above, or fork this repo.
+2. **Choose your track:**
+   - **VS Code:** Clone your repo and open it in VS Code.
+   - **CLI:** Clone your repo locally and install the `copilot` CLI.
+3. **Start the workshop** → [workshop/00-overview.md](workshop/00-overview.md)
 
-## Prerequisites
+---
 
-### Shared
+## ⚙️ Prerequisites
+
+<details>
+<summary><strong>Shared (both tracks)</strong></summary>
 
 - GitHub Copilot (Pro, Business, or Enterprise)
 - Git
 - Node.js
 
-### VS Code track
+</details>
+
+<details>
+<summary><strong>🖥️ VS Code track</strong></summary>
 
 - VS Code v1.107+
-- GitHub Copilot extension signed in
+- GitHub Copilot extension (signed in)
 
-### CLI track
+</details>
+
+<details>
+<summary><strong>💻 CLI track</strong></summary>
 
 - GitHub Copilot CLI (`copilot`)
-- Node.js 22+ if you plan to install the CLI via `npm install -g @github/copilot`
-- Or Homebrew / WinGet if you prefer a native package manager install
+- Node.js 22+ (for `npm install -g @github/copilot`), or Homebrew / WinGet
 
-## Technology Stack
+</details>
 
-- **Framework**: [Astro](https://astro.build/) v5
-- **Runtime**: Node.js with [@astrojs/node](https://docs.astro.build/en/guides/integrations-guide/node/) adapter
-- **Font**: Press Start 2P (retro gaming font)
-- **API**: GitHub's contribution graph API
+---
 
-## License
+## 🛠️ Technology Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | [Astro](https://astro.build/) v5 |
+| Runtime | Node.js + [@astrojs/node](https://docs.astro.build/en/guides/integrations-guide/node/) adapter |
+| Font | Press Start 2P (retro gaming font) |
+| API | GitHub contribution graph API |
+
+---
+
+## 📄 License
 
 MIT
